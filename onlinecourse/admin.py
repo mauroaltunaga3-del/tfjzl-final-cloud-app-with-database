@@ -1,7 +1,7 @@
 
-	from django.contrib import admin
+from django.contrib import admin
 	# <HINT> Import any new Models here
-	from .models import Course, Lesson, Instructor, Learner, Question, Choice, Submission
+from .models import Course, Lesson, Instructor, Learner, Question, Choice, Submission
 
 	# <HINT> Register QuestionInline and ChoiceInline classes here
 
